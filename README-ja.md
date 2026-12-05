@@ -29,22 +29,22 @@
 | ゲーム | ロゴ | オンラインプレイ | カテゴリ |
 |--------|------|------------------|----------|
 | [2048](./2048/) | <img src="./2048/cover.png" alt="2048" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/2048) | パズル |
-| [2048マルチタスク](./2048-Multitask/) | <img src="./2048-multitask/cover.png" alt="2048 Multitask" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/2048-Multitask) | パズル |
+| [2048マルチタスク](./2048-multitask/) | <img src="./2048-multitask/cover.png" alt="2048 Multitask" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/2048-Multitask) | パズル |
 | [キューブ2048](./cubes-2048/) | <img src="./cubes-2048/cover.png" alt="Cubes 2048" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/cubes-2048) | パズル |
 | [カップケーキ2048](./Cupcake-2048/) | <img src="./Cupcake-2048/cover.png" alt="Cupcake 2048" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Cupcake-2048) | パズル |
 | [ドージ2048](./Doge-2048/) | <img src="./Doge-2048/cover.png" alt="Doge 2048" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Doge-2048) | パズル |
-| [ドライブマッド](./Drive-Mad/) | <img src="./drive-mad/cover.png" alt="Drive Mad" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Drive-Mad) | アクション |
-| [エッジサーフ](./Edge-Surf/) | <img src="./edge-surf/cover.png" alt="Edge Surf" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Edge-Surf) | アクション |
+| [ドライブマッド](./drive-mad/) | <img src="./drive-mad/cover.png" alt="Drive Mad" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Drive-Mad) | アクション |
+| [エッジサーフ](./edge-surf/) | <img src="./edge-surf/cover.png" alt="Edge Surf" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Edge-Surf) | アクション |
 | [エッギーカー](./Eggy-Car/) | <img src="./Eggy-Car/cover.png" alt="Eggy Car" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Eggy-Car) | アクション |
 | [フェアスクエア](./Fair-Squares/) | <img src="./Fair-Squares/cover.png" alt="Fair Squares" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Fair-Squares) | パズル |
 | [ファンシーパンツアドベンチャー](./Fancy-Pants-Adventures/) | <img src="./Fancy-Pants-Adventures/cover.png" alt="Fancy Pants Adventures" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Fancy-Pants-Adventures) | アクション |
-| [ファンタジーダッシュ](./Fantasy-Dash/) | <img src="./fantasy-dash/cover.png" alt="Fantasy Dash" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Fantasy-Dash) | アクション |
-| [フラッピーバード](./Flappy-Bird/) | <img src="./flappy-bird/cover.png" alt="Flappy Bird" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Flappy-Bird) | アーケード |
-| [フラッピーバード（代替版）](./FlappyBird/) | <img src="./flappybird/cover.png" alt="Flappy Bird" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/FlappyBird) | アーケード |
+| [ファンタジーダッシュ](./fantasy-dash/) | <img src="./fantasy-dash/cover.png" alt="Fantasy Dash" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Fantasy-Dash) | アクション |
+| [フラッピーバード](./flappy-bird/) | <img src="./flappy-bird/cover.png" alt="Flappy Bird" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Flappy-Bird) | アーケード |
+| [フラッピーバード（代替版）](./flappybird/) | <img src="./flappybird/cover.png" alt="Flappy Bird" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/FlappyBird) | アーケード |
 | [フラッシュテトリス](./Flash-Tetris/) | <img src="./Flash-Tetris/cover.png" alt="Flash Tetris" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Flash-Tetris) | パズル |
-| [ゲームインサイド](./Game-Inside/) | <img src="./game-inside/cover.png" alt="Game Inside" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Game-Inside) | アーケード |
-| [ジオダッシュ](./GeoDash/) | <img src="./geodash/cover.png" alt="Geo Dash" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/GeoDash) | アクション |
-| [おやすみ](./Goodnight/) | <img src="./goodnight/cover.png" alt="Good Night" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Goodnight) | アーケード |
+| [ゲームインサイド](./game-inside/) | <img src="./game-inside/cover.png" alt="Game Inside" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Game-Inside) | アーケード |
+| [ジオダッシュ](./geodash/) | <img src="./geodash/cover.png" alt="Geo Dash" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/GeoDash) | アクション |
+| [おやすみ](./goodnight/) | <img src="./goodnight/cover.png" alt="Good Night" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Goodnight) | アーケード |
 | [ミーム2048](./Meme-2048/) | <img src="./Meme-2048/cover.png" alt="Meme 2048" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/Meme-2048) | パズル |
 | [ポリトラック](./polytrack/) | <img src="./polytrack/cover.png" alt="Poly Track" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/polytrack) | アクション |
 | [スライスマスター](./slicemaster/) | <img src="./slicemaster/cover.png" alt="Slice Master" width="160" height="80"> | [今すぐプレイ](https://cubes-2048.io/games/slicemaster) | アーケード |

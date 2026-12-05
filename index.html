@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>H5 Games Collection</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-hover: #273549;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 32px 20px 64px;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+    .search {
+      flex: 1 1 260px;
+      max-width: 380px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.95rem;
+      outline: none;
+    }
+    .search:focus {
+      border-color: var(--accent);
+    }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .filter-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .filter-btn:hover {
+      color: var(--text);
+      border-color: var(--accent);
+    }
+    .filter-btn.active {
+      background: var(--accent);
+      color: #0f172a;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      background: var(--surface-hover);
+    }
+    .thumb {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: #0b1220;
+      display: block;
+    }
+    .info {
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .title {
+      font-size: 0.98rem;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+    .meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .badge {
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+    }
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 48px 0;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>H5 Games Collection</h1>
+      <p class="subtitle"><span id="count">39</span> HTML5 games ready to play in your browser</p>
+    </header>
+
+    <div class="controls">
+      <input id="search" class="search" type="search" placeholder="Search games..." autocomplete="off" />
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-cat="All">All</button>
+        <button class="filter-btn" data-cat="Puzzle">Puzzle</button>
+        <button class="filter-btn" data-cat="Action">Action</button>
+        <button class="filter-btn" data-cat="Arcade">Arcade</button>
+        <button class="filter-btn" data-cat="Strategy">Strategy</button>
+      </div>
+    </div>
+
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty">No matching games found.</div>
+  </div>
+
+  <script>
+    const GAMES = [
+      { dir: "2048", name: "2048", category: "Puzzle", cover: "./2048/cover.png" },
+      { dir: "2048-balls", name: "2048 Balls", category: "Puzzle", cover: "./2048-balls/cover.png" },
+      { dir: "2048-balls-number-puzzle", name: "2048 Balls Number Puzzle", category: "Puzzle", cover: "./2048-balls-number-puzzle/cover.png" },
+      { dir: "2048-cupcakes", name: "2048 Cupcakes", category: "Puzzle", cover: "./2048-cupcakes/cover.png" },
+      { dir: "2048-cupcakes_car", name: "2048 Cupcakes Car", category: "Puzzle", cover: "./2048-cupcakes_car/style/img/2048.jpg" },
+      { dir: "2048-cupcakes_dinosaur", name: "2048 Cupcakes Dinosaur", category: "Puzzle", cover: "./2048-cupcakes_dinosaur/style/img/2048.jpg" },
+      { dir: "2048-cupcakes_girl", name: "2048 Cupcakes Girl", category: "Puzzle", cover: "./2048-cupcakes_girl/style/img/2048.jpg" },
+      { dir: "2048-multitask", name: "2048 Multitask", category: "Puzzle", cover: "./2048-multitask/cover.png" },
+      { dir: "Cupcake-2048", name: "Cupcake 2048", category: "Puzzle", cover: "./Cupcake-2048/cover.png" },
+      { dir: "Doge-2048", name: "Doge 2048", category: "Puzzle", cover: "./Doge-2048/cover.png" },
+      { dir: "Eggy-Car", name: "Eggy Car", category: "Action", cover: "./Eggy-Car/cover.png" },
+      { dir: "Fair-Squares", name: "Fair Squares", category: "Puzzle", cover: "./Fair-Squares/cover.png" },
+      { dir: "Fancy-Pants-Adventures", name: "Fancy Pants Adventures", category: "Action", cover: "./Fancy-Pants-Adventures/cover.png" },
+      { dir: "Flash-Tetris", name: "Flash Tetris", category: "Puzzle", cover: "./Flash-Tetris/cover.png" },
+      { dir: "Gravity-Soccer", name: "Gravity Soccer", category: "Arcade", cover: "./Gravity-Soccer/cover.png" },
+      { dir: "Meme-2048", name: "Meme 2048", category: "Puzzle", cover: "./Meme-2048/cover.png" },
+      { dir: "blackholesquare", name: "Black Hole Square", category: "Puzzle", cover: "./blackholesquare/cover.png" },
+      { dir: "blockypuzzle", name: "Blocky Puzzle", category: "Puzzle", cover: "./blockypuzzle/cover.png" },
+      { dir: "bubble-shooter-lak", name: "Bubble Shooter Classic", category: "Arcade", cover: "./bubble-shooter-lak/cover.png" },
+      { dir: "cubes-2048", name: "Cubes 2048", category: "Puzzle", cover: "./cubes-2048/cover.png" },
+      { dir: "cubes-2048-max", name: "Cubes 2048 Max", category: "Puzzle", cover: "./cubes-2048-max/cover.png" },
+      { dir: "cubes-2048-v1", name: "Cubes 2048 v1", category: "Puzzle", cover: "./cubes-2048-v1/cover.png" },
+      { dir: "drive-mad", name: "Drive Mad", category: "Action", cover: "./drive-mad/cover.png" },
+      { dir: "edge-surf", name: "Edge Surf", category: "Action", cover: "./edge-surf/cover.png" },
+      { dir: "fantasy-dash", name: "Fantasy Dash", category: "Action", cover: "./fantasy-dash/cover.png" },
+      { dir: "flappy-bird", name: "Flappy Bird", category: "Arcade", cover: "./flappy-bird/cover.png" },
+      { dir: "flappybird", name: "Flappy Bird (Alternative)", category: "Arcade", cover: "./flappybird/cover.png" },
+      { dir: "game-inside", name: "Game Inside", category: "Arcade", cover: "./game-inside/cover.png" },
+      { dir: "geodash", name: "Geo Dash", category: "Action", cover: "./geodash/cover.png" },
+      { dir: "goodnight", name: "Good Night", category: "Arcade", cover: "./goodnight/cover.png" },
+      { dir: "impossible-13", name: "Impossible 13", category: "Puzzle", cover: "./impossible-13/cover.png" },
+      { dir: "merge-shapes", name: "Merge Shapes", category: "Puzzle", cover: "./merge-shapes/cover.png" },
+      { dir: "merge-to-million", name: "Merge to Million", category: "Puzzle", cover: "./merge-to-million/cover.png" },
+      { dir: "miniputt", name: "Mini Putt", category: "Arcade", cover: "./miniputt/cover.png" },
+      { dir: "polytrack", name: "Poly Track", category: "Action", cover: "./polytrack/cover.png" },
+      { dir: "slicemaster", name: "Slice Master", category: "Arcade", cover: "./slicemaster/cover.png" },
+      { dir: "spiderfrvr", name: "Spider FRVR", category: "Strategy", cover: "./spiderfrvr/cover.png" },
+      { dir: "sugar-eyes", name: "Sugar Eyes", category: "Arcade", cover: "./sugar-eyes/cover.png" },
+      { dir: "unoonline", name: "UNO Online", category: "Strategy", cover: "./unoonline/cover.png" }
+    ];
+
+    const grid = document.getElementById("grid");
+    const empty = document.getElementById("empty");
+    const count = document.getElementById("count");
+    const searchInput = document.getElementById("search");
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    let currentCat = "All";
+
+    function render() {
+      const q = searchInput.value.trim().toLowerCase();
+      const filtered = GAMES.filter(g => {
+        const matchCat = currentCat === "All" || g.category === currentCat;
+        const matchQ = !q || g.name.toLowerCase().includes(q) || g.dir.toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+      count.textContent = filtered.length;
+      grid.innerHTML = filtered.map(g => `
+        <a class="card" href="./${g.dir}/">
+          <img class="thumb" src="${g.cover}" alt="${g.name}" loading="lazy" />
+          <div class="info">
+            <div class="title">${g.name}</div>
+            <div class="meta">
+              <span>/${g.dir}/</span>
+              <span class="badge">${g.category}</span>
+            </div>
+          </div>
+        </a>
+      `).join("");
+      empty.style.display = filtered.length ? "none" : "block";
+    }
+
+    searchInput.addEventListener("input", render);
+    filterButtons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        filterButtons.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentCat = btn.dataset.cat;
+        render();
+      });
+    });
+
+    render();
+  </script>
+</body>
+</html>
