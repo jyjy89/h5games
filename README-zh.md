@@ -28,28 +28,28 @@
 
 | 游戏 | 图标 | 在线游玩 | 分类 |
 |------|------|----------|------|
-| [2048](./2048/) | <img src="./2048/cover.png" alt="2048" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/2048) | 益智 |
-| [2048多任务版](./2048-multitask/) | <img src="./2048-multitask/cover.png" alt="2048 Multitask" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/2048-Multitask) | 益智 |
-| [方块2048](./cubes-2048/) | <img src="./cubes-2048/cover.png" alt="Cubes 2048" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/cubes-2048) | 益智 |
-| [纸杯蛋糕2048](./Cupcake-2048/) | <img src="./Cupcake-2048/cover.png" alt="Cupcake 2048" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/Cupcake-2048) | 益智 |
-| [总督2048](./Doge-2048/) | <img src="./Doge-2048/cover.png" alt="Doge 2048" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/Doge-2048) | 益智 |
-| [疯狂驾驶](./drive-mad/) | <img src="./drive-mad/cover.png" alt="Drive Mad" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/Drive-Mad) | 动作 |
-| [边缘冲浪](./edge-surf/) | <img src="./edge-surf/cover.png" alt="Edge Surf" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/Edge-Surf) | 动作 |
-| [鸡蛋车](./Eggy-Car/) | <img src="./Eggy-Car/cover.png" alt="Eggy Car" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/Eggy-Car) | 动作 |
-| [公平方块](./Fair-Squares/) | <img src="./Fair-Squares/cover.png" alt="Fair Squares" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/Fair-Squares) | 益智 |
-| [奇幻裤子冒险](./Fancy-Pants-Adventures/) | <img src="./Fancy-Pants-Adventures/cover.png" alt="Fancy Pants Adventures" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/Fancy-Pants-Adventures) | 动作 |
-| [奇幻冲刺](./fantasy-dash/) | <img src="./fantasy-dash/cover.png" alt="Fantasy Dash" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/Fantasy-Dash) | 动作 |
-| [飞翔的小鸟](./flappy-bird/) | <img src="./flappy-bird/cover.png" alt="Flappy Bird" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/Flappy-Bird) | 街机 |
-| [飞翔的小鸟（备用版）](./flappybird/) | <img src="./flappybird/cover.png" alt="Flappy Bird" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/FlappyBird) | 街机 |
-| [闪光俄罗斯方块](./Flash-Tetris/) | <img src="./Flash-Tetris/cover.png" alt="Flash Tetris" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/Flash-Tetris) | 益智 |
-| [游戏中的游戏](./game-inside/) | <img src="./game-inside/cover.png" alt="Game Inside" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/Game-Inside) | 街机 |
-| [几何冲刺](./geodash/) | <img src="./geodash/cover.png" alt="Geo Dash" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/GeoDash) | 动作 |
-| [晚安](./goodnight/) | <img src="./goodnight/cover.png" alt="Good Night" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/Goodnight) | 街机 |
-| [表情包2048](./Meme-2048/) | <img src="./Meme-2048/cover.png" alt="Meme 2048" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/Meme-2048) | 益智 |
-| [多边形赛道](./polytrack/) | <img src="./polytrack/cover.png" alt="Poly Track" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/polytrack) | 动作 |
-| [切片大师](./slicemaster/) | <img src="./slicemaster/cover.png" alt="Slice Master" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/slicemaster) | 街机 |
-| [蜘蛛纸牌](./spiderfrvr/) | <img src="./spiderfrvr/cover.png" alt="Spider FRVR" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/spiderfrvr) | 策略 |
-| [UNO在线](./unoonline/) | <img src="./unoonline/cover.png" alt="UNO Online" width="160" height="80"> | [立即游玩](https://cubes-2048.io/games/unoonline) | 策略 |
+| [2048](./2048/) | <img src="./2048/cover.png" alt="2048" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/2048) | 益智 |
+| [2048多任务版](./2048-multitask/) | <img src="./2048-multitask/cover.png" alt="2048 Multitask" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/2048-Multitask) | 益智 |
+| [方块2048](./cubes-2048/) | <img src="./cubes-2048/cover.png" alt="Cubes 2048" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/cubes-2048) | 益智 |
+| [纸杯蛋糕2048](./Cupcake-2048/) | <img src="./Cupcake-2048/cover.png" alt="Cupcake 2048" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/Cupcake-2048) | 益智 |
+| [总督2048](./Doge-2048/) | <img src="./Doge-2048/cover.png" alt="Doge 2048" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/Doge-2048) | 益智 |
+| [疯狂驾驶](./drive-mad/) | <img src="./drive-mad/cover.png" alt="Drive Mad" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/Drive-Mad) | 动作 |
+| [边缘冲浪](./edge-surf/) | <img src="./edge-surf/cover.png" alt="Edge Surf" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/Edge-Surf) | 动作 |
+| [鸡蛋车](./Eggy-Car/) | <img src="./Eggy-Car/cover.png" alt="Eggy Car" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/Eggy-Car) | 动作 |
+| [公平方块](./Fair-Squares/) | <img src="./Fair-Squares/cover.png" alt="Fair Squares" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/Fair-Squares) | 益智 |
+| [奇幻裤子冒险](./Fancy-Pants-Adventures/) | <img src="./Fancy-Pants-Adventures/cover.png" alt="Fancy Pants Adventures" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/Fancy-Pants-Adventures) | 动作 |
+| [奇幻冲刺](./fantasy-dash/) | <img src="./fantasy-dash/cover.png" alt="Fantasy Dash" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/Fantasy-Dash) | 动作 |
+| [飞翔的小鸟](./flappy-bird/) | <img src="./flappy-bird/cover.png" alt="Flappy Bird" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/Flappy-Bird) | 街机 |
+| [飞翔的小鸟（备用版）](./flappybird/) | <img src="./flappybird/cover.png" alt="Flappy Bird" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/FlappyBird) | 街机 |
+| [闪光俄罗斯方块](./Flash-Tetris/) | <img src="./Flash-Tetris/cover.png" alt="Flash Tetris" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/Flash-Tetris) | 益智 |
+| [游戏中的游戏](./game-inside/) | <img src="./game-inside/cover.png" alt="Game Inside" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/Game-Inside) | 街机 |
+| [几何冲刺](./geodash/) | <img src="./geodash/cover.png" alt="Geo Dash" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/GeoDash) | 动作 |
+| [晚安](./goodnight/) | <img src="./goodnight/cover.png" alt="Good Night" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/Goodnight) | 街机 |
+| [表情包2048](./Meme-2048/) | <img src="./Meme-2048/cover.png" alt="Meme 2048" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/Meme-2048) | 益智 |
+| [多边形赛道](./polytrack/) | <img src="./polytrack/cover.png" alt="Poly Track" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/polytrack) | 动作 |
+| [切片大师](./slicemaster/) | <img src="./slicemaster/cover.png" alt="Slice Master" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/slicemaster) | 街机 |
+| [蜘蛛纸牌](./spiderfrvr/) | <img src="./spiderfrvr/cover.png" alt="Spider FRVR" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/spiderfrvr) | 策略 |
+| [UNO在线](./unoonline/) | <img src="./unoonline/cover.png" alt="UNO Online" width="160" height="80"> | [立即游玩](https://cubes2048.org/games/unoonline) | 策略 |
 | [2048弹球](./2048-balls/) | <img src="./2048-balls/cover.png" alt="2048 Balls" width="160" height="80"> | [立即游玩](./2048-balls/) | 益智 |
 | [2048数字球](./2048-balls-number-puzzle/) | <img src="./2048-balls-number-puzzle/cover.png" alt="2048 Balls Number Puzzle" width="160" height="80"> | [立即游玩](./2048-balls-number-puzzle/) | 益智 |
 | [纸杯蛋糕2048（新版）](./2048-cupcakes/) | <img src="./2048-cupcakes/cover.png" alt="2048 Cupcakes" width="160" height="80"> | [立即游玩](./2048-cupcakes/) | 益智 |
